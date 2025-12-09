@@ -1,0 +1,2410 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_37c27a187869b3f7a15374178034f70e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+<div style="position: fixed; bottom: 50px; left: 50px; z-index:9999; 
+            background-color:white; padding: 10px; border:2px solid grey;">
+<p><b>Charging Station Power Levels</b></p>
+<p><span style="color:gray;">●</span> Level 1 (&lt;7kW)</p>
+<p><span style="color:blue;">●</span> Level 2 (7-20kW)</p>
+<p><span style="color:orange;">●</span> Fast (20-50kW)</p>
+<p><span style="color:red;">●</span> Ultra-Fast (&gt;50kW)</p>
+</div>
+    
+            <div class="folium-map" id="map_37c27a187869b3f7a15374178034f70e" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_37c27a187869b3f7a15374178034f70e = L.map(
+                "map_37c27a187869b3f7a15374178034f70e",
+                {
+                    center: [42.3555, -71.0565],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_ea5fd23b84c2da80de8dd2f08037202f = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ea5fd23b84c2da80de8dd2f08037202f.addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+            var circle_marker_92d5a3112e5f3df788475bac98979900 = L.circleMarker(
+                [42.35605, -71.0555],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_ae991afd8ebb4ce887c4a7969dedb855 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4029452360846e4a24973416fb0099f3 = $(`<div id="html_4029452360846e4a24973416fb0099f3" style="width: 100.0%; height: 100.0%;">     <b>GARAGE AT PO SQ LEVEL 5-002AB</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 130 Congress St, Boston     </div>`)[0];
+                popup_ae991afd8ebb4ce887c4a7969dedb855.setContent(html_4029452360846e4a24973416fb0099f3);
+            
+        
+
+        circle_marker_92d5a3112e5f3df788475bac98979900.bindPopup(popup_ae991afd8ebb4ce887c4a7969dedb855)
+        ;
+
+        
+    
+    
+            var circle_marker_fc20c4add80e84bdebc08d4f5d638eb6 = L.circleMarker(
+                [42.35615, -71.05554],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_d4756852b8db3fc097e482707bbbfe6d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0bc1f1dc6700c80822c3e1e9a7569071 = $(`<div id="html_0bc1f1dc6700c80822c3e1e9a7569071" style="width: 100.0%; height: 100.0%;">     <b>GARAGE AT PO SQ LEVEL 5-001AB</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 130 Congress St, Boston     </div>`)[0];
+                popup_d4756852b8db3fc097e482707bbbfe6d.setContent(html_0bc1f1dc6700c80822c3e1e9a7569071);
+            
+        
+
+        circle_marker_fc20c4add80e84bdebc08d4f5d638eb6.bindPopup(popup_d4756852b8db3fc097e482707bbbfe6d)
+        ;
+
+        
+    
+    
+            var circle_marker_b8dfbb3e927954cad17c3c7b60b9577b = L.circleMarker(
+                [42.356167, -71.05554],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_0ad8082274e206976a0d8673b6b475b5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_64f9272c9547ea70209acc350bc5c83e = $(`<div id="html_64f9272c9547ea70209acc350bc5c83e" style="width: 100.0%; height: 100.0%;">     <b>GARAGE AT PO SQ LEVEL 2-003AB</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 130 Congress St, Boston     </div>`)[0];
+                popup_0ad8082274e206976a0d8673b6b475b5.setContent(html_64f9272c9547ea70209acc350bc5c83e);
+            
+        
+
+        circle_marker_b8dfbb3e927954cad17c3c7b60b9577b.bindPopup(popup_0ad8082274e206976a0d8673b6b475b5)
+        ;
+
+        
+    
+    
+            var circle_marker_8b185a57cc8d61d5e0f2b0f10ad380ca = L.circleMarker(
+                [42.356415, -71.055786],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_292b991c3e63f162a77773dd19936c3d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_eddb671fce9d7d96927f5bdc4f52dcae = $(`<div id="html_eddb671fce9d7d96927f5bdc4f52dcae" style="width: 100.0%; height: 100.0%;">     <b>GARAGE AT PO SQ LEVEL 4-003AB</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 0 Post Office Square, Boston     </div>`)[0];
+                popup_292b991c3e63f162a77773dd19936c3d.setContent(html_eddb671fce9d7d96927f5bdc4f52dcae);
+            
+        
+
+        circle_marker_8b185a57cc8d61d5e0f2b0f10ad380ca.bindPopup(popup_292b991c3e63f162a77773dd19936c3d)
+        ;
+
+        
+    
+    
+            var circle_marker_c7edeed610aa9a908bf30103ce2128aa = L.circleMarker(
+                [42.355522, -71.054859],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_bba654a6b530373024d1ec67cd4d8b9c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4634d155e9e3fa453aada0afdab61519 = $(`<div id="html_4634d155e9e3fa453aada0afdab61519" style="width: 100.0%; height: 100.0%;">     <b>50 POST OFFICE STATION #3</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 50 Post Office Square, Boston     </div>`)[0];
+                popup_bba654a6b530373024d1ec67cd4d8b9c.setContent(html_4634d155e9e3fa453aada0afdab61519);
+            
+        
+
+        circle_marker_c7edeed610aa9a908bf30103ce2128aa.bindPopup(popup_bba654a6b530373024d1ec67cd4d8b9c)
+        ;
+
+        
+    
+    
+            var circle_marker_6d32a7adfb8844e27fe6f092d43a74d7 = L.circleMarker(
+                [42.354474, -71.0554013],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_cc7e5398b580cb69afe450a12d897d0c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_56d9fa2350768543d0fca84d36424d90 = $(`<div id="html_56d9fa2350768543d0fca84d36424d90" style="width: 100.0%; height: 100.0%;">     <b>100 High Street</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 100 High Street, Boston     </div>`)[0];
+                popup_cc7e5398b580cb69afe450a12d897d0c.setContent(html_56d9fa2350768543d0fca84d36424d90);
+            
+        
+
+        circle_marker_6d32a7adfb8844e27fe6f092d43a74d7.bindPopup(popup_cc7e5398b580cb69afe450a12d897d0c)
+        ;
+
+        
+    
+    
+            var circle_marker_10690045213c67b8e8293a91bae145db = L.circleMarker(
+                [42.354474, -71.0554013],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_896bbeb22951933e2ff18a9b181ae9c9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_26bf6af01853440b9ba8fd9ae0249c3c = $(`<div id="html_26bf6af01853440b9ba8fd9ae0249c3c" style="width: 100.0%; height: 100.0%;">     <b>100 High Street</b><br>     Power: 3.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 100 High Street, Boston     </div>`)[0];
+                popup_896bbeb22951933e2ff18a9b181ae9c9.setContent(html_26bf6af01853440b9ba8fd9ae0249c3c);
+            
+        
+
+        circle_marker_10690045213c67b8e8293a91bae145db.bindPopup(popup_896bbeb22951933e2ff18a9b181ae9c9)
+        ;
+
+        
+    
+    
+            var circle_marker_2257b70e9ecbe9d76eeca6bf1a5c8c5f = L.circleMarker(
+                [42.356157, -71.058224],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_806b55b98569b8d99c349ebe77823127 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_64d1926047a94905f035c9734feae92b = $(`<div id="html_64d1926047a94905f035c9734feae92b" style="width: 100.0%; height: 100.0%;">     <b>33 Arch St</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 33 Arch St, Boston     </div>`)[0];
+                popup_806b55b98569b8d99c349ebe77823127.setContent(html_64d1926047a94905f035c9734feae92b);
+            
+        
+
+        circle_marker_2257b70e9ecbe9d76eeca6bf1a5c8c5f.bindPopup(popup_806b55b98569b8d99c349ebe77823127)
+        ;
+
+        
+    
+    
+            var circle_marker_a176115c3eaed04dc232e69058cab59e = L.circleMarker(
+                [42.357006, -71.0561],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_f16bdde8cb197cab9dc33ac7b678650b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_917638b8dcc11cdb3d52590984f9acca = $(`<div id="html_917638b8dcc11cdb3d52590984f9acca" style="width: 100.0%; height: 100.0%;">     <b>GARAGE AT PO SQ LEVEL 4-002AB</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 65 Post Office Square, Boston     </div>`)[0];
+                popup_f16bdde8cb197cab9dc33ac7b678650b.setContent(html_917638b8dcc11cdb3d52590984f9acca);
+            
+        
+
+        circle_marker_a176115c3eaed04dc232e69058cab59e.bindPopup(popup_f16bdde8cb197cab9dc33ac7b678650b)
+        ;
+
+        
+    
+    
+            var circle_marker_1c0e68cee400129b747276b33ebd624d = L.circleMarker(
+                [42.357094, -71.05615],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_34048caef140be3774ea2bd7e26b983d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a76feebeb6e3167df6c9f80a30d2a6b0 = $(`<div id="html_a76feebeb6e3167df6c9f80a30d2a6b0" style="width: 100.0%; height: 100.0%;">     <b>GARAGE AT PO SQ LEVEL 4-001AB</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 90 Milk St, Boston     </div>`)[0];
+                popup_34048caef140be3774ea2bd7e26b983d.setContent(html_a76feebeb6e3167df6c9f80a30d2a6b0);
+            
+        
+
+        circle_marker_1c0e68cee400129b747276b33ebd624d.bindPopup(popup_34048caef140be3774ea2bd7e26b983d)
+        ;
+
+        
+    
+    
+            var circle_marker_b5947dede005c7b81499f611c15699da = L.circleMarker(
+                [42.357009, -71.057609],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_a195e4af04c91b522be4f782049be1ab = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e1167130e21e0ce24cc78e842ebfaf9c = $(`<div id="html_e1167130e21e0ce24cc78e842ebfaf9c" style="width: 100.0%; height: 100.0%;">     <b>Ponte Gadea Boston LLC</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 50 Milk St, Boston     </div>`)[0];
+                popup_a195e4af04c91b522be4f782049be1ab.setContent(html_e1167130e21e0ce24cc78e842ebfaf9c);
+            
+        
+
+        circle_marker_b5947dede005c7b81499f611c15699da.bindPopup(popup_a195e4af04c91b522be4f782049be1ab)
+        ;
+
+        
+    
+    
+            var circle_marker_2d82524ed7bae350d1f690ac760bad47 = L.circleMarker(
+                [42.357412, -71.056588],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_e174623f71d286a0b5c40b3f3e512a57 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b00ed011d6c438a2ebea2278ef8bd22c = $(`<div id="html_b00ed011d6c438a2ebea2278ef8bd22c" style="width: 100.0%; height: 100.0%;">     <b>Environmental Protection Agency</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 5 Post Office Square, Boston     </div>`)[0];
+                popup_e174623f71d286a0b5c40b3f3e512a57.setContent(html_b00ed011d6c438a2ebea2278ef8bd22c);
+            
+        
+
+        circle_marker_2d82524ed7bae350d1f690ac760bad47.bindPopup(popup_e174623f71d286a0b5c40b3f3e512a57)
+        ;
+
+        
+    
+    
+            var circle_marker_4c1c96df36f1ff012b16bf8e258564fd = L.circleMarker(
+                [42.355167, -71.053529],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_4ecfd9ca325ba2012444a3844ce8e445 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_34b92b3d60a0eded40f8d2df9666d599 = $(`<div id="html_34b92b3d60a0eded40f8d2df9666d599" style="width: 100.0%; height: 100.0%;">     <b>125 HIGH ST STATION 3</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 125 High St, Boston     </div>`)[0];
+                popup_4ecfd9ca325ba2012444a3844ce8e445.setContent(html_34b92b3d60a0eded40f8d2df9666d599);
+            
+        
+
+        circle_marker_4c1c96df36f1ff012b16bf8e258564fd.bindPopup(popup_4ecfd9ca325ba2012444a3844ce8e445)
+        ;
+
+        
+    
+    
+            var circle_marker_f8fc94480f77572f834595bb42cc3857 = L.circleMarker(
+                [42.355789, -71.05954],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_394c29b22c69414fdc7ccee719e2bd2b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7b1fc8ab77857c757609dd053d36cdee = $(`<div id="html_7b1fc8ab77857c757609dd053d36cdee" style="width: 100.0%; height: 100.0%;">     <b>Millennium Tower Boston - 2nd Floor</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 1 Franklin Street, Boston     </div>`)[0];
+                popup_394c29b22c69414fdc7ccee719e2bd2b.setContent(html_7b1fc8ab77857c757609dd053d36cdee);
+            
+        
+
+        circle_marker_f8fc94480f77572f834595bb42cc3857.bindPopup(popup_394c29b22c69414fdc7ccee719e2bd2b)
+        ;
+
+        
+    
+    
+            var circle_marker_65bada5dd33523fb49f4ab119de38f37 = L.circleMarker(
+                [42.354099, -71.059294],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_98d75baab41e7f39003fe8ba4a089630 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0e44b25745d9acd621a9d03ddfd02138 = $(`<div id="html_0e44b25745d9acd621a9d03ddfd02138" style="width: 100.0%; height: 100.0%;">     <b>55 SUMMER 55 SUMMER 1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 55 Summer St, Boston     </div>`)[0];
+                popup_98d75baab41e7f39003fe8ba4a089630.setContent(html_0e44b25745d9acd621a9d03ddfd02138);
+            
+        
+
+        circle_marker_65bada5dd33523fb49f4ab119de38f37.bindPopup(popup_98d75baab41e7f39003fe8ba4a089630)
+        ;
+
+        
+    
+    
+            var circle_marker_fd94b9f4d8f612bd03a6c8980b0e9b12 = L.circleMarker(
+                [42.356544, -71.053383],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_0e933a7f751e2a1e8715372e0210cd41 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_982a271640cac6375a2e5ef5bcadf6c2 = $(`<div id="html_982a271640cac6375a2e5ef5bcadf6c2" style="width: 100.0%; height: 100.0%;">     <b>CLARENDON GROUP 265 FRANKLIN D</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 265 Franklin St, Boston     </div>`)[0];
+                popup_0e933a7f751e2a1e8715372e0210cd41.setContent(html_982a271640cac6375a2e5ef5bcadf6c2);
+            
+        
+
+        circle_marker_fd94b9f4d8f612bd03a6c8980b0e9b12.bindPopup(popup_0e933a7f751e2a1e8715372e0210cd41)
+        ;
+
+        
+    
+    
+            var circle_marker_52ffa82e25829e95fd9eb6eb72194721 = L.circleMarker(
+                [42.353125, -71.057729],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_c9c51b3dc8a93504f51c218e7f5fb95f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_400307d7644f60240b061c67a1921e91 = $(`<div id="html_400307d7644f60240b061c67a1921e91" style="width: 100.0%; height: 100.0%;">     <b>OXFORDPROP 125 SUMMER ST 1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 125 Summer Street, Boston     </div>`)[0];
+                popup_c9c51b3dc8a93504f51c218e7f5fb95f.setContent(html_400307d7644f60240b061c67a1921e91);
+            
+        
+
+        circle_marker_52ffa82e25829e95fd9eb6eb72194721.bindPopup(popup_c9c51b3dc8a93504f51c218e7f5fb95f)
+        ;
+
+        
+    
+    
+            var circle_marker_8e76f2d58c1bebef5b9b6d80d58f8041 = L.circleMarker(
+                [42.355456, -71.053052],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_2a18d8472912099da88cdcba63c584cc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_20d27d1ff7981439561bb022b2071cad = $(`<div id="html_20d27d1ff7981439561bb022b2071cad" style="width: 100.0%; height: 100.0%;">     <b>125 HIGH ST STATION 2</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 125 High St, Boston     </div>`)[0];
+                popup_2a18d8472912099da88cdcba63c584cc.setContent(html_20d27d1ff7981439561bb022b2071cad);
+            
+        
+
+        circle_marker_8e76f2d58c1bebef5b9b6d80d58f8041.bindPopup(popup_2a18d8472912099da88cdcba63c584cc)
+        ;
+
+        
+    
+    
+            var circle_marker_f5c5042c94b3d8070a9481ea97e9c2f8 = L.circleMarker(
+                [42.356556, -71.053345],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_9aee157aaeb05abfe9ce4cf4c8de1e26 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c9f6b20377276c95540d6b481c12ce82 = $(`<div id="html_c9f6b20377276c95540d6b481c12ce82" style="width: 100.0%; height: 100.0%;">     <b>CLARENDON GROUP 265 FRANKLIN B</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 265 Franklin St, Boston     </div>`)[0];
+                popup_9aee157aaeb05abfe9ce4cf4c8de1e26.setContent(html_c9f6b20377276c95540d6b481c12ce82);
+            
+        
+
+        circle_marker_f5c5042c94b3d8070a9481ea97e9c2f8.bindPopup(popup_9aee157aaeb05abfe9ce4cf4c8de1e26)
+        ;
+
+        
+    
+    
+            var circle_marker_520cc6f402b03ed3716e280f10868b91 = L.circleMarker(
+                [42.356518, -71.053307],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_08cb8d625e0d01fdaa684d60cca1e6a3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b94b01d60d0e6ec20f44155c2fd2d395 = $(`<div id="html_b94b01d60d0e6ec20f44155c2fd2d395" style="width: 100.0%; height: 100.0%;">     <b>CLARENDON GROUP 265 FRANKLIN A</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 265 Franklin St, Boston     </div>`)[0];
+                popup_08cb8d625e0d01fdaa684d60cca1e6a3.setContent(html_b94b01d60d0e6ec20f44155c2fd2d395);
+            
+        
+
+        circle_marker_520cc6f402b03ed3716e280f10868b91.bindPopup(popup_08cb8d625e0d01fdaa684d60cca1e6a3)
+        ;
+
+        
+    
+    
+            var circle_marker_0bc05169b580d0167d7f66cc6c1811ee = L.circleMarker(
+                [42.35783, -71.05851],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_24432d6bf330aa324d31f47734e329cb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2dd6088bfc409e1bc544b5fcc74e5a66 = $(`<div id="html_2dd6088bfc409e1bc544b5fcc74e5a66" style="width: 100.0%; height: 100.0%;">     <b>PI ALLEY GARAGE EV #1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 275 Washington Street, Boston     </div>`)[0];
+                popup_24432d6bf330aa324d31f47734e329cb.setContent(html_2dd6088bfc409e1bc544b5fcc74e5a66);
+            
+        
+
+        circle_marker_0bc05169b580d0167d7f66cc6c1811ee.bindPopup(popup_24432d6bf330aa324d31f47734e329cb)
+        ;
+
+        
+    
+    
+            var circle_marker_d74dee2e016bc2bf6491e3ead8851b00 = L.circleMarker(
+                [42.3529541, -71.0579565],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_3dbb1f30d411ed82557465b77493aa62 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4f1b1d028cef427e25b0d08e69038795 = $(`<div id="html_4f1b1d028cef427e25b0d08e69038795" style="width: 100.0%; height: 100.0%;">     <b>State Street Financial Center Parking</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 1 Lincoln St, Boston     </div>`)[0];
+                popup_3dbb1f30d411ed82557465b77493aa62.setContent(html_4f1b1d028cef427e25b0d08e69038795);
+            
+        
+
+        circle_marker_d74dee2e016bc2bf6491e3ead8851b00.bindPopup(popup_3dbb1f30d411ed82557465b77493aa62)
+        ;
+
+        
+    
+    
+            var circle_marker_03e276d220398bdc8dc78dffc7a07d6e = L.circleMarker(
+                [42.358238, -71.055224],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_6136fc97f2e5eaef6bd767c55bd2026f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e3e56896dd7bab8729225f06a8f8ec35 = $(`<div id="html_e3e56896dd7bab8729225f06a8f8ec35" style="width: 100.0%; height: 100.0%;">     <b>75 STATE ST. CHARGER #1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 75 State Street, Boston     </div>`)[0];
+                popup_6136fc97f2e5eaef6bd767c55bd2026f.setContent(html_e3e56896dd7bab8729225f06a8f8ec35);
+            
+        
+
+        circle_marker_03e276d220398bdc8dc78dffc7a07d6e.bindPopup(popup_6136fc97f2e5eaef6bd767c55bd2026f)
+        ;
+
+        
+    
+    
+            var circle_marker_8621c141cfde14671985787110446c78 = L.circleMarker(
+                [42.355792, -71.052471],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_de1619ac803331f52bc21c63b80523c3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ed9785c2477a7ac373a5fd8b1e58a776 = $(`<div id="html_ed9785c2477a7ac373a5fd8b1e58a776" style="width: 100.0%; height: 100.0%;">     <b>IP GARAGE IP P3 #2</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 1 International Place, Boston     </div>`)[0];
+                popup_de1619ac803331f52bc21c63b80523c3.setContent(html_ed9785c2477a7ac373a5fd8b1e58a776);
+            
+        
+
+        circle_marker_8621c141cfde14671985787110446c78.bindPopup(popup_de1619ac803331f52bc21c63b80523c3)
+        ;
+
+        
+    
+    
+            var circle_marker_212b917730dac5610f258685b2c4de1d = L.circleMarker(
+                [42.355778, -71.052454],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_ed4a425a73addacef69007d02b64d234 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ee88e049084aac05b48ed1ff4bff8823 = $(`<div id="html_ee88e049084aac05b48ed1ff4bff8823" style="width: 100.0%; height: 100.0%;">     <b>IP GARAGE IP P3 #3</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 1 International Place, Boston     </div>`)[0];
+                popup_ed4a425a73addacef69007d02b64d234.setContent(html_ee88e049084aac05b48ed1ff4bff8823);
+            
+        
+
+        circle_marker_212b917730dac5610f258685b2c4de1d.bindPopup(popup_ed4a425a73addacef69007d02b64d234)
+        ;
+
+        
+    
+    
+            var circle_marker_278455b8be7a8691cb7bf767c5634a28 = L.circleMarker(
+                [42.3585224, -71.0561664],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_ba4e145b1979e59e85bdd68fe77c52b4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_33982a759ae839c26f6be85f969e0549 = $(`<div id="html_33982a759ae839c26f6be85f969e0549" style="width: 100.0%; height: 100.0%;">     <b>53 State Street</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 53 State St, Boston     </div>`)[0];
+                popup_ba4e145b1979e59e85bdd68fe77c52b4.setContent(html_33982a759ae839c26f6be85f969e0549);
+            
+        
+
+        circle_marker_278455b8be7a8691cb7bf767c5634a28.bindPopup(popup_ba4e145b1979e59e85bdd68fe77c52b4)
+        ;
+
+        
+    
+    
+            var circle_marker_944d1b2a16ab6b888e189e41297f5588 = L.circleMarker(
+                [42.358449, -71.055089],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_ea4066f324081a01fc5124b8abcf65e9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_402ddd5870f85d22f212357c49341149 = $(`<div id="html_402ddd5870f85d22f212357c49341149" style="width: 100.0%; height: 100.0%;">     <b>State Street Garage</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 75 State St, Boston     </div>`)[0];
+                popup_ea4066f324081a01fc5124b8abcf65e9.setContent(html_402ddd5870f85d22f212357c49341149);
+            
+        
+
+        circle_marker_944d1b2a16ab6b888e189e41297f5588.bindPopup(popup_ea4066f324081a01fc5124b8abcf65e9)
+        ;
+
+        
+    
+    
+            var circle_marker_a73174353b1451e6528dc00fbbb1b8bb = L.circleMarker(
+                [42.352242, -71.05628],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_c3450446e9598a52a277ac9966f032d0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d0f5098f27499038585bf33fe880af89 = $(`<div id="html_d0f5098f27499038585bf33fe880af89" style="width: 100.0%; height: 100.0%;">     <b>OFC EV CHARGER VEHICLE 1 AND 2</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 675 Atlantic Ave, Boston     </div>`)[0];
+                popup_c3450446e9598a52a277ac9966f032d0.setContent(html_d0f5098f27499038585bf33fe880af89);
+            
+        
+
+        circle_marker_a73174353b1451e6528dc00fbbb1b8bb.bindPopup(popup_c3450446e9598a52a277ac9966f032d0)
+        ;
+
+        
+    
+    
+            var circle_marker_6a596ae09517867fa77c7dd12d2e5dc8 = L.circleMarker(
+                [42.356039, -71.052138],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_8c7435fccbf4622c88a9503633196de8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a6ae1b3bb25db288272db2e7d591483a = $(`<div id="html_a6ae1b3bb25db288272db2e7d591483a" style="width: 100.0%; height: 100.0%;">     <b>IP GARAGE IP STATION #2</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 1 International Pl, Boston     </div>`)[0];
+                popup_8c7435fccbf4622c88a9503633196de8.setContent(html_a6ae1b3bb25db288272db2e7d591483a);
+            
+        
+
+        circle_marker_6a596ae09517867fa77c7dd12d2e5dc8.bindPopup(popup_8c7435fccbf4622c88a9503633196de8)
+        ;
+
+        
+    
+    
+            var circle_marker_af626c3f48f76dc076f958472fd7ff39 = L.circleMarker(
+                [42.358777, -71.056201],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_74fcccf30808d375d14347c92adaae38 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0188da49f2dfa63558bd89b2a30ec4ac = $(`<div id="html_0188da49f2dfa63558bd89b2a30ec4ac" style="width: 100.0%; height: 100.0%;">     <b>53 State St</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 53 State St, Boston     </div>`)[0];
+                popup_74fcccf30808d375d14347c92adaae38.setContent(html_0188da49f2dfa63558bd89b2a30ec4ac);
+            
+        
+
+        circle_marker_af626c3f48f76dc076f958472fd7ff39.bindPopup(popup_74fcccf30808d375d14347c92adaae38)
+        ;
+
+        
+    
+    
+            var circle_marker_d3b4c767c2eba2af5b4bcd4674e16d72 = L.circleMarker(
+                [42.352194, -71.056269],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_e97d3940904e2123ce5331e6f83da5c9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_284f92c6b04816d52d805af9a904f3b7 = $(`<div id="html_284f92c6b04816d52d805af9a904f3b7" style="width: 100.0%; height: 100.0%;">     <b>OFC EV CHARGER VEHICLE 3 AND 4</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 675 Atlantic Ave, Boston     </div>`)[0];
+                popup_e97d3940904e2123ce5331e6f83da5c9.setContent(html_284f92c6b04816d52d805af9a904f3b7);
+            
+        
+
+        circle_marker_d3b4c767c2eba2af5b4bcd4674e16d72.bindPopup(popup_e97d3940904e2123ce5331e6f83da5c9)
+        ;
+
+        
+    
+    
+            var circle_marker_496bb9fd93cd29f54c0a63928adafd85 = L.circleMarker(
+                [42.353325, -71.0527613],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_b9c7a10be5da898a124f1641621bc289 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4322842e3299233d4495dfb82f3ddf2d = $(`<div id="html_4322842e3299233d4495dfb82f3ddf2d" style="width: 100.0%; height: 100.0%;">     <b>ATLANTIC WHARF</b><br>     Power: 3.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 280 Congress St, Boston     </div>`)[0];
+                popup_b9c7a10be5da898a124f1641621bc289.setContent(html_4322842e3299233d4495dfb82f3ddf2d);
+            
+        
+
+        circle_marker_496bb9fd93cd29f54c0a63928adafd85.bindPopup(popup_b9c7a10be5da898a124f1641621bc289)
+        ;
+
+        
+    
+    
+            var circle_marker_1b0c8b2448d5c8523cd3e0e1a2e86321 = L.circleMarker(
+                [42.353325, -71.052761],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_6ff1161c08924eba07de7f23d763dde9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2969a9cf62352e6db7ba0adb325a669c = $(`<div id="html_2969a9cf62352e6db7ba0adb325a669c" style="width: 100.0%; height: 100.0%;">     <b>ATLANTIC WHARF ATLANTIC WHARF</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 280 Congress St, Boston     </div>`)[0];
+                popup_6ff1161c08924eba07de7f23d763dde9.setContent(html_2969a9cf62352e6db7ba0adb325a669c);
+            
+        
+
+        circle_marker_1b0c8b2448d5c8523cd3e0e1a2e86321.bindPopup(popup_6ff1161c08924eba07de7f23d763dde9)
+        ;
+
+        
+    
+    
+            var circle_marker_7cc4e7289ff37a6be49eb2ed1514d908 = L.circleMarker(
+                [42.3573448, -71.0607035],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_892b2ac9064b0b11654c2a408db0b082 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ce627541d1ef01605fe150cd501589c7 = $(`<div id="html_ce627541d1ef01605fe150cd501589c7" style="width: 100.0%; height: 100.0%;">     <b>Kimpton Nine Zero Hotel - Tesla</b><br>     Power: 16.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 90 Tremont St, Boston     </div>`)[0];
+                popup_892b2ac9064b0b11654c2a408db0b082.setContent(html_ce627541d1ef01605fe150cd501589c7);
+            
+        
+
+        circle_marker_7cc4e7289ff37a6be49eb2ed1514d908.bindPopup(popup_892b2ac9064b0b11654c2a408db0b082)
+        ;
+
+        
+    
+    
+            var circle_marker_13d22ea80f1513d4816bd664d6eed25f = L.circleMarker(
+                [42.3526764, -71.0534165],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_380c9ea0f765ec00637219a00e37577e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c7358ae2120ec187377a355f5965fe05 = $(`<div id="html_c7358ae2120ec187377a355f5965fe05" style="width: 100.0%; height: 100.0%;">     <b>FEDERAL RESERVE</b><br>     Power: 3.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 600 Atlantic Ave, Boston     </div>`)[0];
+                popup_380c9ea0f765ec00637219a00e37577e.setContent(html_c7358ae2120ec187377a355f5965fe05);
+            
+        
+
+        circle_marker_13d22ea80f1513d4816bd664d6eed25f.bindPopup(popup_380c9ea0f765ec00637219a00e37577e)
+        ;
+
+        
+    
+    
+            var circle_marker_7f4977f60550d58f3199cc55fb886c8e = L.circleMarker(
+                [42.3533492, -71.0605569],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_2ad002ed692aff568b6c5f86f5cb1c90 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9401a15d2f4d379e5d2acb17ac1b3305 = $(`<div id="html_9401a15d2f4d379e5d2acb17ac1b3305" style="width: 100.0%; height: 100.0%;">     <b>PILGRIM PARKING</b><br>     Power: 3.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: Lafayette Garage 1 Ave de Lafayette, Boston     </div>`)[0];
+                popup_2ad002ed692aff568b6c5f86f5cb1c90.setContent(html_9401a15d2f4d379e5d2acb17ac1b3305);
+            
+        
+
+        circle_marker_7f4977f60550d58f3199cc55fb886c8e.bindPopup(popup_2ad002ed692aff568b6c5f86f5cb1c90)
+        ;
+
+        
+    
+    
+            var circle_marker_f64614b56066e091b13dca8fbead67b8 = L.circleMarker(
+                [42.353349, -71.060557],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_b373ae13e3925c7192161d0c0c18fc24 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bb33c5f5015e6c4d6688b3c9de7815ac = $(`<div id="html_bb33c5f5015e6c4d6688b3c9de7815ac" style="width: 100.0%; height: 100.0%;">     <b>LAFAYETTE LAFAYETTE (2)</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: Lafayette Garage 1 Ave de Lafayette, Boston     </div>`)[0];
+                popup_b373ae13e3925c7192161d0c0c18fc24.setContent(html_bb33c5f5015e6c4d6688b3c9de7815ac);
+            
+        
+
+        circle_marker_f64614b56066e091b13dca8fbead67b8.bindPopup(popup_b373ae13e3925c7192161d0c0c18fc24)
+        ;
+
+        
+    
+    
+            var circle_marker_ddce585e9e27410b09ea31fafa5d1c51 = L.circleMarker(
+                [42.353314, -71.060594],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_373356dbce8d18c0bf312abe5db68461 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c40dfaa2516e14d9749edf53ba16be6f = $(`<div id="html_c40dfaa2516e14d9749edf53ba16be6f" style="width: 100.0%; height: 100.0%;">     <b>LAFAYETTE LAFAYETTE (1)</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: Lafayette Garage 1 Ave de Lafayette, Boston     </div>`)[0];
+                popup_373356dbce8d18c0bf312abe5db68461.setContent(html_c40dfaa2516e14d9749edf53ba16be6f);
+            
+        
+
+        circle_marker_ddce585e9e27410b09ea31fafa5d1c51.bindPopup(popup_373356dbce8d18c0bf312abe5db68461)
+        ;
+
+        
+    
+    
+            var circle_marker_e9843b852bf25522486927eb2e854c72 = L.circleMarker(
+                [42.358437, -71.060708],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_febc6a503726baab8d0b5b571b712f6c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0815bfe3b686be52f0025c3c553d9ae7 = $(`<div id="html_0815bfe3b686be52f0025c3c553d9ae7" style="width: 100.0%; height: 100.0%;">     <b>PRO.PARK1BEACON BEACON ST GW 1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 1 Beacon St, Boston     </div>`)[0];
+                popup_febc6a503726baab8d0b5b571b712f6c.setContent(html_0815bfe3b686be52f0025c3c553d9ae7);
+            
+        
+
+        circle_marker_e9843b852bf25522486927eb2e854c72.bindPopup(popup_febc6a503726baab8d0b5b571b712f6c)
+        ;
+
+        
+    
+    
+            var circle_marker_f155a91887d69098ca4358e976296fd6 = L.circleMarker(
+                [42.35845, -71.06073],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_e3a3f516e6a224aef8e2d71b7956d5cc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_727a4d55d65b25fb5c7956ce0cf0c47b = $(`<div id="html_727a4d55d65b25fb5c7956ce0cf0c47b" style="width: 100.0%; height: 100.0%;">     <b>One Beacon Garage - Tesla Destination</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 1 Beacon Street, Boston     </div>`)[0];
+                popup_e3a3f516e6a224aef8e2d71b7956d5cc.setContent(html_727a4d55d65b25fb5c7956ce0cf0c47b);
+            
+        
+
+        circle_marker_f155a91887d69098ca4358e976296fd6.bindPopup(popup_e3a3f516e6a224aef8e2d71b7956d5cc)
+        ;
+
+        
+    
+    
+            var circle_marker_a05767516ce2e512e69e176f16f58556 = L.circleMarker(
+                [42.359821, -71.056267],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_d27841c2ac865f2434cbe779cb12c5ae = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3f863de17062dd48637b0d5b1a782eef = $(`<div id="html_3f863de17062dd48637b0d5b1a782eef" style="width: 100.0%; height: 100.0%;">     <b>60 State St</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 60 State St, Boston     </div>`)[0];
+                popup_d27841c2ac865f2434cbe779cb12c5ae.setContent(html_3f863de17062dd48637b0d5b1a782eef);
+            
+        
+
+        circle_marker_a05767516ce2e512e69e176f16f58556.bindPopup(popup_d27841c2ac865f2434cbe779cb12c5ae)
+        ;
+
+        
+    
+    
+            var circle_marker_7044f36fa6febbe2e95c50cb3dac5466 = L.circleMarker(
+                [42.3509652, -71.0579017],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_8eefbc9a5ada736ab2e14fa46baf9a65 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e816a85be359e1ec8750b5f7bd4ada14 = $(`<div id="html_e816a85be359e1ec8750b5f7bd4ada14" style="width: 100.0%; height: 100.0%;">     <b>Otello Lofts</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 112 Beach St, Boston     </div>`)[0];
+                popup_8eefbc9a5ada736ab2e14fa46baf9a65.setContent(html_e816a85be359e1ec8750b5f7bd4ada14);
+            
+        
+
+        circle_marker_7044f36fa6febbe2e95c50cb3dac5466.bindPopup(popup_8eefbc9a5ada736ab2e14fa46baf9a65)
+        ;
+
+        
+    
+    
+            var circle_marker_1de9cbc6c56a7e9e846735d29c4ce1b8 = L.circleMarker(
+                [42.356597, -71.050381],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_0c20da283202b09f2ce30c855e3aaf31 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fad619c9bcde0f3af201ef770cfb4d57 = $(`<div id="html_fad619c9bcde0f3af201ef770cfb4d57" style="width: 100.0%; height: 100.0%;">     <b>Rowes Wharf</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 30 Rowes Wharf, Boston     </div>`)[0];
+                popup_0c20da283202b09f2ce30c855e3aaf31.setContent(html_fad619c9bcde0f3af201ef770cfb4d57);
+            
+        
+
+        circle_marker_1de9cbc6c56a7e9e846735d29c4ce1b8.bindPopup(popup_0c20da283202b09f2ce30c855e3aaf31)
+        ;
+
+        
+    
+    
+            var circle_marker_9efe3181f4b494675f813fd4e77d188c = L.circleMarker(
+                [42.3538741, -71.0500591],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_b9eb67ad6e9315c83f9af841b709f609 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_860cefe09ba175e5d100c42de689a67e = $(`<div id="html_860cefe09ba175e5d100c42de689a67e" style="width: 100.0%; height: 100.0%;">     <b>WMSP</b><br>     Power: 3.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 85 Seaport Blvd, Boston     </div>`)[0];
+                popup_b9eb67ad6e9315c83f9af841b709f609.setContent(html_860cefe09ba175e5d100c42de689a67e);
+            
+        
+
+        circle_marker_9efe3181f4b494675f813fd4e77d188c.bindPopup(popup_b9eb67ad6e9315c83f9af841b709f609)
+        ;
+
+        
+    
+    
+            var circle_marker_6579991cc302003990fc6f9eed21f0f5 = L.circleMarker(
+                [42.353874, -71.050059],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_03867c2f7be8b294a50f23533000f02b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2e9c0a0b0c41b2e71702d5079dae4755 = $(`<div id="html_2e9c0a0b0c41b2e71702d5079dae4755" style="width: 100.0%; height: 100.0%;">     <b>WMSP STATION 1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 85 Seaport Blvd, Boston     </div>`)[0];
+                popup_03867c2f7be8b294a50f23533000f02b.setContent(html_2e9c0a0b0c41b2e71702d5079dae4755);
+            
+        
+
+        circle_marker_6579991cc302003990fc6f9eed21f0f5.bindPopup(popup_03867c2f7be8b294a50f23533000f02b)
+        ;
+
+        
+    
+    
+            var circle_marker_370e5c11ef9464134777152c191c4b17 = L.circleMarker(
+                [42.350336, -71.057088],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_6c9d46a28a14fa0295535694ac4774b6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_064d53b2f156f3d3d6f222573032ca7a = $(`<div id="html_064d53b2f156f3d3d6f222573032ca7a" style="width: 100.0%; height: 100.0%;">     <b>OXFORDPROP 745 ATLANTIC 2</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 745 Atlantic Ave, Boston     </div>`)[0];
+                popup_6c9d46a28a14fa0295535694ac4774b6.setContent(html_064d53b2f156f3d3d6f222573032ca7a);
+            
+        
+
+        circle_marker_370e5c11ef9464134777152c191c4b17.bindPopup(popup_6c9d46a28a14fa0295535694ac4774b6)
+        ;
+
+        
+    
+    
+            var circle_marker_c27d870e4bf575c01e97ff137d4399bf = L.circleMarker(
+                [42.36, -71.06],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_ffb6efc7e0dc6c95554bf5681bd18c81 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f2b91f99db278d3c5b0a81df9a3a3e27 = $(`<div id="html_f2b91f99db278d3c5b0a81df9a3a3e27" style="width: 100.0%; height: 100.0%;">     <b>Center Plaza Garage</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 30 Somerset St, Boston     </div>`)[0];
+                popup_ffb6efc7e0dc6c95554bf5681bd18c81.setContent(html_f2b91f99db278d3c5b0a81df9a3a3e27);
+            
+        
+
+        circle_marker_c27d870e4bf575c01e97ff137d4399bf.bindPopup(popup_ffb6efc7e0dc6c95554bf5681bd18c81)
+        ;
+
+        
+    
+    
+            var circle_marker_2bd9f83eb8b81a1af7b3b176422610b0 = L.circleMarker(
+                [42.350321, -71.057058],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_03ff54a797d78b56df143e8675d8cb49 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ebe422c2451686231c0e35c7d3b7b1db = $(`<div id="html_ebe422c2451686231c0e35c7d3b7b1db" style="width: 100.0%; height: 100.0%;">     <b>OXFORDPROP 745 ATLANTIC 1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 745 Atlantic Ave, Boston     </div>`)[0];
+                popup_03ff54a797d78b56df143e8675d8cb49.setContent(html_ebe422c2451686231c0e35c7d3b7b1db);
+            
+        
+
+        circle_marker_2bd9f83eb8b81a1af7b3b176422610b0.bindPopup(popup_03ff54a797d78b56df143e8675d8cb49)
+        ;
+
+        
+    
+    
+            var circle_marker_b1ec055aaa2a5ff157716203ea564108 = L.circleMarker(
+                [42.3608233, -71.055775],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_3e848c65a00f410693c211f8fcc0ed83 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a1c90cf64987ccc00359f92a4624d0df = $(`<div id="html_a1c90cf64987ccc00359f92a4624d0df" style="width: 100.0%; height: 100.0%;">     <b>Millennium Bostonian Hotel - Tesla</b><br>     Power: 16.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 25 North St, Boston     </div>`)[0];
+                popup_3e848c65a00f410693c211f8fcc0ed83.setContent(html_a1c90cf64987ccc00359f92a4624d0df);
+            
+        
+
+        circle_marker_b1ec055aaa2a5ff157716203ea564108.bindPopup(popup_3e848c65a00f410693c211f8fcc0ed83)
+        ;
+
+        
+    
+    
+            var circle_marker_a5a1dae3b7b864bff5543d5b96324f2b = L.circleMarker(
+                [42.352784, -71.063099],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_a56e25787d90862da90244cb9934e5ff = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6c70c8910a8e1fb2947d4a85e51ebc8a = $(`<div id="html_6c70c8910a8e1fb2947d4a85e51ebc8a" style="width: 100.0%; height: 100.0%;">     <b>The Ritz-Carlton, Boston - Tesla Destination</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 2 Avery St, Boston     </div>`)[0];
+                popup_a56e25787d90862da90244cb9934e5ff.setContent(html_6c70c8910a8e1fb2947d4a85e51ebc8a);
+            
+        
+
+        circle_marker_a5a1dae3b7b864bff5543d5b96324f2b.bindPopup(popup_a56e25787d90862da90244cb9934e5ff)
+        ;
+
+        
+    
+    
+            var circle_marker_07b596d649ed2f8a88abf0f6837c2ee2 = L.circleMarker(
+                [42.3610186, -71.0549916],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_1af85e5647a9b5bc264777d31f1d31a3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0ab59a6cdaf2aa3b2794a1b2abb497b7 = $(`<div id="html_0ab59a6cdaf2aa3b2794a1b2abb497b7" style="width: 100.0%; height: 100.0%;">     <b>Dock Square Parking Garage</b><br>     Power: 16.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 20 Clinton St, Boston     </div>`)[0];
+                popup_1af85e5647a9b5bc264777d31f1d31a3.setContent(html_0ab59a6cdaf2aa3b2794a1b2abb497b7);
+            
+        
+
+        circle_marker_07b596d649ed2f8a88abf0f6837c2ee2.bindPopup(popup_1af85e5647a9b5bc264777d31f1d31a3)
+        ;
+
+        
+    
+    
+            var circle_marker_c23c7aa3a7c5804392dff2edcabddfc7 = L.circleMarker(
+                [42.361019, -71.054992],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_85dded848fc8d732955f63d3e20a1e03 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1485ffd3914d6a7b0e51329552e70276 = $(`<div id="html_1485ffd3914d6a7b0e51329552e70276" style="width: 100.0%; height: 100.0%;">     <b>Dock Square Parking Garage - Tesla Destination</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 20 Clinton St, Boston     </div>`)[0];
+                popup_85dded848fc8d732955f63d3e20a1e03.setContent(html_1485ffd3914d6a7b0e51329552e70276);
+            
+        
+
+        circle_marker_c23c7aa3a7c5804392dff2edcabddfc7.bindPopup(popup_85dded848fc8d732955f63d3e20a1e03)
+        ;
+
+        
+    
+    
+            var circle_marker_205f62e4a7ff63250a8683835113a920 = L.circleMarker(
+                [42.35952, -71.06224],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_9eb9ee1aeb87e2ef269626c37e315a32 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_eb0035bb20817cd668f52cbf59f2e917 = $(`<div id="html_eb0035bb20817cd668f52cbf59f2e917" style="width: 100.0%; height: 100.0%;">     <b>DCAMM McCormack Building</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 1 Ashburton Pl, Boston     </div>`)[0];
+                popup_9eb9ee1aeb87e2ef269626c37e315a32.setContent(html_eb0035bb20817cd668f52cbf59f2e917);
+            
+        
+
+        circle_marker_205f62e4a7ff63250a8683835113a920.bindPopup(popup_9eb9ee1aeb87e2ef269626c37e315a32)
+        ;
+
+        
+    
+    
+            var circle_marker_b255d16e0ba342d7814ab03577897b51 = L.circleMarker(
+                [42.3500878, -71.0601936],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_c46e8be85f8c013d2d4892aa0df1c287 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_882c8f9c65f1d8d2074c82e10af31c8b = $(`<div id="html_882c8f9c65f1d8d2074c82e10af31c8b" style="width: 100.0%; height: 100.0%;">     <b>PILGRIM PARKING</b><br>     Power: 3.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 99 Kneeland Street, Boston     </div>`)[0];
+                popup_c46e8be85f8c013d2d4892aa0df1c287.setContent(html_882c8f9c65f1d8d2074c82e10af31c8b);
+            
+        
+
+        circle_marker_b255d16e0ba342d7814ab03577897b51.bindPopup(popup_c46e8be85f8c013d2d4892aa0df1c287)
+        ;
+
+        
+    
+    
+            var circle_marker_c40b7622bc078a6d1395e598d64f67c5 = L.circleMarker(
+                [42.359957, -71.062137],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_66be4be00f59e61e2b0fb2ee98163470 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a92b1ce934e80989daca896601a6bbc4 = $(`<div id="html_a92b1ce934e80989daca896601a6bbc4" style="width: 100.0%; height: 100.0%;">     <b>Standard Parking</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 100 Cambridge St, Boston     </div>`)[0];
+                popup_66be4be00f59e61e2b0fb2ee98163470.setContent(html_a92b1ce934e80989daca896601a6bbc4);
+            
+        
+
+        circle_marker_c40b7622bc078a6d1395e598d64f67c5.bindPopup(popup_66be4be00f59e61e2b0fb2ee98163470)
+        ;
+
+        
+    
+    
+            var circle_marker_73b57565f534e4cb3356e58df1510446 = L.circleMarker(
+                [42.3603342, -71.0616615],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_b379525c33bb5afd4e6db07eed1e0d60 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4a1d9a07b40c1d9e2323d5509d496d8d = $(`<div id="html_4a1d9a07b40c1d9e2323d5509d496d8d" style="width: 100.0%; height: 100.0%;">     <b>Center Plaza Garage 3</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 30 Somerset St, Boston     </div>`)[0];
+                popup_b379525c33bb5afd4e6db07eed1e0d60.setContent(html_4a1d9a07b40c1d9e2323d5509d496d8d);
+            
+        
+
+        circle_marker_73b57565f534e4cb3356e58df1510446.bindPopup(popup_b379525c33bb5afd4e6db07eed1e0d60)
+        ;
+
+        
+    
+    
+            var circle_marker_654f46f4a8398fd0def6912f483449f6 = L.circleMarker(
+                [42.35169, -71.06309],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_3e0ba94d06cb3757bfea3665535ba91b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_158eb32ad8324db4a768f1dd6632ee4d = $(`<div id="html_158eb32ad8324db4a768f1dd6632ee4d" style="width: 100.0%; height: 100.0%;">     <b>KENSINGTON KENSINGTON 4</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 669-675 Washington St, Boston     </div>`)[0];
+                popup_3e0ba94d06cb3757bfea3665535ba91b.setContent(html_158eb32ad8324db4a768f1dd6632ee4d);
+            
+        
+
+        circle_marker_654f46f4a8398fd0def6912f483449f6.bindPopup(popup_3e0ba94d06cb3757bfea3665535ba91b)
+        ;
+
+        
+    
+    
+            var circle_marker_2a288eceb62c13c48163fbca4612890f = L.circleMarker(
+                [42.349103, -71.058258],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_606daa5e0507c4b3600cb2d63a2affb2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1edc72fd0d3062a9dc2350d119356db8 = $(`<div id="html_1edc72fd0d3062a9dc2350d119356db8" style="width: 100.0%; height: 100.0%;">     <b>KNEELAND ST KNEELAND ST</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 153-173 Kneeland St, Boston     </div>`)[0];
+                popup_606daa5e0507c4b3600cb2d63a2affb2.setContent(html_1edc72fd0d3062a9dc2350d119356db8);
+            
+        
+
+        circle_marker_2a288eceb62c13c48163fbca4612890f.bindPopup(popup_606daa5e0507c4b3600cb2d63a2affb2)
+        ;
+
+        
+    
+    
+            var circle_marker_32ce97c774c26fdd21d10f1995aa94fc = L.circleMarker(
+                [42.349639, -71.060535],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_03b41c60aa40590f49da5120836aa2d4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0673216c6e97c5c7125ff747bf2eb2d5 = $(`<div id="html_0673216c6e97c5c7125ff747bf2eb2d5" style="width: 100.0%; height: 100.0%;">     <b>ONE GREENWAY GREENWAY P1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 99 Kneeland Street, Boston     </div>`)[0];
+                popup_03b41c60aa40590f49da5120836aa2d4.setContent(html_0673216c6e97c5c7125ff747bf2eb2d5);
+            
+        
+
+        circle_marker_32ce97c774c26fdd21d10f1995aa94fc.bindPopup(popup_03b41c60aa40590f49da5120836aa2d4)
+        ;
+
+        
+    
+    
+            var circle_marker_ef1c09d4858959680b2f518c749c4cfe = L.circleMarker(
+                [42.3530934, -71.0476406],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_37a39d10fe8a7d78b98919a0542da64b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_84354caf49483fefb1e3e50355714819 = $(`<div id="html_84354caf49483fefb1e3e50355714819" style="width: 100.0%; height: 100.0%;">     <b>WMK</b><br>     Power: 3.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: Seaport Blvd, Boston     </div>`)[0];
+                popup_37a39d10fe8a7d78b98919a0542da64b.setContent(html_84354caf49483fefb1e3e50355714819);
+            
+        
+
+        circle_marker_ef1c09d4858959680b2f518c749c4cfe.bindPopup(popup_37a39d10fe8a7d78b98919a0542da64b)
+        ;
+
+        
+    
+    
+            var circle_marker_10f259cab409d610f1143ef7e8972a7e = L.circleMarker(
+                [42.35323, -71.047537],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_66bddf874c87d428c6eae5477334f945 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bd272552f9d605bd1ca31d8a79f79e7c = $(`<div id="html_bd272552f9d605bd1ca31d8a79f79e7c" style="width: 100.0%; height: 100.0%;">     <b>ONE SEAPORT STATION 1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 25 Northern Ave, Boston     </div>`)[0];
+                popup_66bddf874c87d428c6eae5477334f945.setContent(html_bd272552f9d605bd1ca31d8a79f79e7c);
+            
+        
+
+        circle_marker_10f259cab409d610f1143ef7e8972a7e.bindPopup(popup_66bddf874c87d428c6eae5477334f945)
+        ;
+
+        
+    
+    
+            var circle_marker_8619817494f776b2ac7b758fccec380a = L.circleMarker(
+                [42.36235, -71.059166],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_db1af3f4636435a13573a780566cf0d3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1f19073ddcd7e245cff65163e83ac625 = $(`<div id="html_1f19073ddcd7e245cff65163e83ac625" style="width: 100.0%; height: 100.0%;">     <b>BULFINCH EV 5</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 50 New Sudbury St, Boston     </div>`)[0];
+                popup_db1af3f4636435a13573a780566cf0d3.setContent(html_1f19073ddcd7e245cff65163e83ac625);
+            
+        
+
+        circle_marker_8619817494f776b2ac7b758fccec380a.bindPopup(popup_db1af3f4636435a13573a780566cf0d3)
+        ;
+
+        
+    
+    
+            var circle_marker_82aaf1516a91cf4b5855d093be464540 = L.circleMarker(
+                [42.353339, -71.047304],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_bc1f66deeb623b9993dc9297b4237350 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3ad3ae200da7f2f299ef6aa2644a27f4 = $(`<div id="html_3ad3ae200da7f2f299ef6aa2644a27f4" style="width: 100.0%; height: 100.0%;">     <b>ONE SEAPORT STATION 2</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 25 Northern Ave, Boston     </div>`)[0];
+                popup_bc1f66deeb623b9993dc9297b4237350.setContent(html_3ad3ae200da7f2f299ef6aa2644a27f4);
+            
+        
+
+        circle_marker_82aaf1516a91cf4b5855d093be464540.bindPopup(popup_bc1f66deeb623b9993dc9297b4237350)
+        ;
+
+        
+    
+    
+            var circle_marker_a8a8f45a0fb2486c223b5972e55dc8bc = L.circleMarker(
+                [42.362392, -71.05907],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_368052888838c74142045bd97d627805 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b7d8c4d81bdade4b7d6b8883a00f3107 = $(`<div id="html_b7d8c4d81bdade4b7d6b8883a00f3107" style="width: 100.0%; height: 100.0%;">     <b>BULFINCH EV 4</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 50 New Sudbury St, Boston     </div>`)[0];
+                popup_368052888838c74142045bd97d627805.setContent(html_b7d8c4d81bdade4b7d6b8883a00f3107);
+            
+        
+
+        circle_marker_a8a8f45a0fb2486c223b5972e55dc8bc.bindPopup(popup_368052888838c74142045bd97d627805)
+        ;
+
+        
+    
+    
+            var circle_marker_d3f8c627ad1eb892e2e1620a7de2468c = L.circleMarker(
+                [42.362423, -71.05902],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_1161497ad8946ec8d2ca7c6b14bbed6b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a84f7a8eb49de0eb7625056d90ee18f8 = $(`<div id="html_a84f7a8eb49de0eb7625056d90ee18f8" style="width: 100.0%; height: 100.0%;">     <b>BULFINCH EV 2</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 50 New  Sudbury St, Boston     </div>`)[0];
+                popup_1161497ad8946ec8d2ca7c6b14bbed6b.setContent(html_a84f7a8eb49de0eb7625056d90ee18f8);
+            
+        
+
+        circle_marker_d3f8c627ad1eb892e2e1620a7de2468c.bindPopup(popup_1161497ad8946ec8d2ca7c6b14bbed6b)
+        ;
+
+        
+    
+    
+            var circle_marker_597d02dcf873f4c3018d1ea84a565462 = L.circleMarker(
+                [42.362427, -71.059006],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_1de5efe0fe001ffb9b3a18ba4d14d9d5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1862fa8b6cdc9390d5408a9866dbe340 = $(`<div id="html_1862fa8b6cdc9390d5408a9866dbe340" style="width: 100.0%; height: 100.0%;">     <b>BULFINCH EV 1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 50 New Sudbury St, Boston     </div>`)[0];
+                popup_1de5efe0fe001ffb9b3a18ba4d14d9d5.setContent(html_1862fa8b6cdc9390d5408a9866dbe340);
+            
+        
+
+        circle_marker_597d02dcf873f4c3018d1ea84a565462.bindPopup(popup_1de5efe0fe001ffb9b3a18ba4d14d9d5)
+        ;
+
+        
+    
+    
+            var circle_marker_67cd318cf5870a5f090269110b62c743 = L.circleMarker(
+                [42.34881, -71.050849],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_031f433cb786b777c23a467f4dc3c5d5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_eea7fa3281ec53368780ce60ccf17242 = $(`<div id="html_eea7fa3281ec53368780ce60ccf17242" style="width: 100.0%; height: 100.0%;">     <b>10 NECCO STREET STATION 4</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 10 Necco Ct, Boston     </div>`)[0];
+                popup_031f433cb786b777c23a467f4dc3c5d5.setContent(html_eea7fa3281ec53368780ce60ccf17242);
+            
+        
+
+        circle_marker_67cd318cf5870a5f090269110b62c743.bindPopup(popup_031f433cb786b777c23a467f4dc3c5d5)
+        ;
+
+        
+    
+    
+            var circle_marker_4b0b637e14af991a58beca0006c708f8 = L.circleMarker(
+                [42.348781, -71.050754],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_6435a9fc97a2ff8227db91277d9ffb07 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4d7e0ce3f6773564d091a739cc53c2f2 = $(`<div id="html_4d7e0ce3f6773564d091a739cc53c2f2" style="width: 100.0%; height: 100.0%;">     <b>10 NECCO STREET STATION 2</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 10 Necco Ct, Boston     </div>`)[0];
+                popup_6435a9fc97a2ff8227db91277d9ffb07.setContent(html_4d7e0ce3f6773564d091a739cc53c2f2);
+            
+        
+
+        circle_marker_4b0b637e14af991a58beca0006c708f8.bindPopup(popup_6435a9fc97a2ff8227db91277d9ffb07)
+        ;
+
+        
+    
+    
+            var circle_marker_0b598123083d7ac728507d736f799491 = L.circleMarker(
+                [42.348747, -71.050827],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_0c431d5faad150fb5d1b95462870ee39 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4e85ee63f120f3b9eb3558fb673299dc = $(`<div id="html_4e85ee63f120f3b9eb3558fb673299dc" style="width: 100.0%; height: 100.0%;">     <b>10 NECCO STREET STATION 8</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 10 Necco Ct, Boston     </div>`)[0];
+                popup_0c431d5faad150fb5d1b95462870ee39.setContent(html_4e85ee63f120f3b9eb3558fb673299dc);
+            
+        
+
+        circle_marker_0b598123083d7ac728507d736f799491.bindPopup(popup_0c431d5faad150fb5d1b95462870ee39)
+        ;
+
+        
+    
+    
+            var circle_marker_e1c45752fd99ef7a129dc1a2a60c7233 = L.circleMarker(
+                [42.348691, -71.050945],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_7df4386b84928e7794adb51b9620f8f0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_89d2d973e3b29fe1d414f30d60fa2443 = $(`<div id="html_89d2d973e3b29fe1d414f30d60fa2443" style="width: 100.0%; height: 100.0%;">     <b>10 NECCO STREET STATION 10</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 10 Necco St, Boston     </div>`)[0];
+                popup_7df4386b84928e7794adb51b9620f8f0.setContent(html_89d2d973e3b29fe1d414f30d60fa2443);
+            
+        
+
+        circle_marker_e1c45752fd99ef7a129dc1a2a60c7233.bindPopup(popup_7df4386b84928e7794adb51b9620f8f0)
+        ;
+
+        
+    
+    
+            var circle_marker_2efabc2bd7111fe9e6edd543c81b420b = L.circleMarker(
+                [42.34885, -71.050591],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_78bd5a4b5545f3a8541b29e511ad7764 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_436cd01ea71345af525720126107eea0 = $(`<div id="html_436cd01ea71345af525720126107eea0" style="width: 100.0%; height: 100.0%;">     <b>10 NECCO STREET STATION 6</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 10 Necco Ct, Boston     </div>`)[0];
+                popup_78bd5a4b5545f3a8541b29e511ad7764.setContent(html_436cd01ea71345af525720126107eea0);
+            
+        
+
+        circle_marker_2efabc2bd7111fe9e6edd543c81b420b.bindPopup(popup_78bd5a4b5545f3a8541b29e511ad7764)
+        ;
+
+        
+    
+    
+            var circle_marker_ae56b2817ad4d3fba81028a03db247ed = L.circleMarker(
+                [42.348644, -71.050795],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_1c46ed51ef795238250df3c541e4e69e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_828d3bfdb959aef10eea0abfe46e596a = $(`<div id="html_828d3bfdb959aef10eea0abfe46e596a" style="width: 100.0%; height: 100.0%;">     <b>10 NECCO STREET STATION 5</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 10 Necco St, Boston     </div>`)[0];
+                popup_1c46ed51ef795238250df3c541e4e69e.setContent(html_828d3bfdb959aef10eea0abfe46e596a);
+            
+        
+
+        circle_marker_ae56b2817ad4d3fba81028a03db247ed.bindPopup(popup_1c46ed51ef795238250df3c541e4e69e)
+        ;
+
+        
+    
+    
+            var circle_marker_38e1b65956ec5645ad87c82d7d951d4c = L.circleMarker(
+                [42.3508154, -71.0655748],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_a8b19d6e282ec7e2340ea360a27f808b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c0aed498be5b94e4d320080837ab3cba = $(`<div id="html_c0aed498be5b94e4d320080837ab3cba" style="width: 100.0%; height: 100.0%;">     <b>W Boston Hotel - Tesla</b><br>     Power: 13.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 100 Stuart St, Boston     </div>`)[0];
+                popup_a8b19d6e282ec7e2340ea360a27f808b.setContent(html_c0aed498be5b94e4d320080837ab3cba);
+            
+        
+
+        circle_marker_38e1b65956ec5645ad87c82d7d951d4c.bindPopup(popup_a8b19d6e282ec7e2340ea360a27f808b)
+        ;
+
+        
+    
+    
+            var circle_marker_9dfbb049ab4ed9675f87bdfeb15e757a = L.circleMarker(
+                [42.354994, -71.067928],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_a0d92b066b463cd23f19048e2f7de447 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_eb1d6af63f39ddc8633f4fabb8fd25bd = $(`<div id="html_eb1d6af63f39ddc8633f4fabb8fd25bd" style="width: 100.0%; height: 100.0%;">     <b>MCCA BOS COM GARAGE6</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 0 Charles St, Boston     </div>`)[0];
+                popup_a0d92b066b463cd23f19048e2f7de447.setContent(html_eb1d6af63f39ddc8633f4fabb8fd25bd);
+            
+        
+
+        circle_marker_9dfbb049ab4ed9675f87bdfeb15e757a.bindPopup(popup_a0d92b066b463cd23f19048e2f7de447)
+        ;
+
+        
+    
+    
+            var circle_marker_22cb7ba1654c6ccb47c009492a3b39bd = L.circleMarker(
+                [42.35335, -71.0677],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_5ade5aad8535a1c8be7d790249d6c83f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2d5eb23f3736191d550378a9d057ad57 = $(`<div id="html_2d5eb23f3736191d550378a9d057ad57" style="width: 100.0%; height: 100.0%;">     <b>MCCA BOS COM GARAGE3</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 0 Charles St, Boston     </div>`)[0];
+                popup_5ade5aad8535a1c8be7d790249d6c83f.setContent(html_2d5eb23f3736191d550378a9d057ad57);
+            
+        
+
+        circle_marker_22cb7ba1654c6ccb47c009492a3b39bd.bindPopup(popup_5ade5aad8535a1c8be7d790249d6c83f)
+        ;
+
+        
+    
+    
+            var circle_marker_bbc4357920d176ee4f3071555c4614b1 = L.circleMarker(
+                [42.351358, -71.066683],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_b7e73ba3d63c2b4fc3352feac5900ae3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_75a03c04c95c8f6860ddc53c354a79c8 = $(`<div id="html_75a03c04c95c8f6860ddc53c354a79c8" style="width: 100.0%; height: 100.0%;">     <b>10 PARK PLAZA 10 PUG #1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 10 Park Plaza, Boston     </div>`)[0];
+                popup_b7e73ba3d63c2b4fc3352feac5900ae3.setContent(html_75a03c04c95c8f6860ddc53c354a79c8);
+            
+        
+
+        circle_marker_bbc4357920d176ee4f3071555c4614b1.bindPopup(popup_b7e73ba3d63c2b4fc3352feac5900ae3)
+        ;
+
+        
+    
+    
+            var circle_marker_1f257d0cb353198e8a0012c63fe51162 = L.circleMarker(
+                [42.353659, -71.067884],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_ed29c97331ef0719e73b231b6205e95c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8b540e514cdbddca1f6be5fdb31ec5a1 = $(`<div id="html_8b540e514cdbddca1f6be5fdb31ec5a1" style="width: 100.0%; height: 100.0%;">     <b>MCCA BOS COM GARAGE1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 0 Charles St, Boston     </div>`)[0];
+                popup_ed29c97331ef0719e73b231b6205e95c.setContent(html_8b540e514cdbddca1f6be5fdb31ec5a1);
+            
+        
+
+        circle_marker_1f257d0cb353198e8a0012c63fe51162.bindPopup(popup_ed29c97331ef0719e73b231b6205e95c)
+        ;
+
+        
+    
+    
+            var circle_marker_0835c0c67bec4c5c73d78b74c922f45b = L.circleMarker(
+                [42.353769, -71.045071],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_3c247d1b7439459c5a569cb8c4898cd7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f78c2b508c913bc768259f4f891e873e = $(`<div id="html_f78c2b508c913bc768259f4f891e873e" style="width: 100.0%; height: 100.0%;">     <b>FAN PIER E STATION 7</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 10 Fan Pier Boulevard, Boston     </div>`)[0];
+                popup_3c247d1b7439459c5a569cb8c4898cd7.setContent(html_f78c2b508c913bc768259f4f891e873e);
+            
+        
+
+        circle_marker_0835c0c67bec4c5c73d78b74c922f45b.bindPopup(popup_3c247d1b7439459c5a569cb8c4898cd7)
+        ;
+
+        
+    
+    
+            var circle_marker_bff4248a29cf2282a10c4770ebc13f04 = L.circleMarker(
+                [42.3503, -71.04717],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_cc799a2309bdfe31ce207aca870dc1c0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_29ac7004a898cab76ba8318117400ddb = $(`<div id="html_29ac7004a898cab76ba8318117400ddb" style="width: 100.0%; height: 100.0%;">     <b>VPNE Stillings St. Garage</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 11 Stillings St, Boston     </div>`)[0];
+                popup_cc799a2309bdfe31ce207aca870dc1c0.setContent(html_29ac7004a898cab76ba8318117400ddb);
+            
+        
+
+        circle_marker_bff4248a29cf2282a10c4770ebc13f04.bindPopup(popup_cc799a2309bdfe31ce207aca870dc1c0)
+        ;
+
+        
+    
+    
+            var circle_marker_a151c31dcc5fd65a54b453d401fb155e = L.circleMarker(
+                [42.353976, -71.068038],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_d28e1089fd672bb50203b85982ca90b4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_89d78378e8401c78341ba3deb1d703b7 = $(`<div id="html_89d78378e8401c78341ba3deb1d703b7" style="width: 100.0%; height: 100.0%;">     <b>MCCA BOS COM GARAGE4</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 0 Charles St, Boston     </div>`)[0];
+                popup_d28e1089fd672bb50203b85982ca90b4.setContent(html_89d78378e8401c78341ba3deb1d703b7);
+            
+        
+
+        circle_marker_a151c31dcc5fd65a54b453d401fb155e.bindPopup(popup_d28e1089fd672bb50203b85982ca90b4)
+        ;
+
+        
+    
+    
+            var circle_marker_4a3aecfbb36b5148cd3b6619d5cbf581 = L.circleMarker(
+                [42.354226, -71.04487],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_ab4989cc646cc336d64e66e0bb288c0b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0c222f5534c2c7a83484c5fb3d87b025 = $(`<div id="html_0c222f5534c2c7a83484c5fb3d87b025" style="width: 100.0%; height: 100.0%;">     <b>FAN PIER E STATION 1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 10 Fan Pier Boulevard, Boston     </div>`)[0];
+                popup_ab4989cc646cc336d64e66e0bb288c0b.setContent(html_0c222f5534c2c7a83484c5fb3d87b025);
+            
+        
+
+        circle_marker_4a3aecfbb36b5148cd3b6619d5cbf581.bindPopup(popup_ab4989cc646cc336d64e66e0bb288c0b)
+        ;
+
+        
+    
+    
+            var circle_marker_34987dc6671fb524c534763130324fe3 = L.circleMarker(
+                [42.349444, -71.047495],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_d641572ec6b6a5848379c83df2b9a8d0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_06bc634c20360030ae03c86d0d616329 = $(`<div id="html_06bc634c20360030ae03c86d0d616329" style="width: 100.0%; height: 100.0%;">     <b>400 SUMMER ST P2-EAST 2</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 27 W Service Rd Ext, Boston     </div>`)[0];
+                popup_d641572ec6b6a5848379c83df2b9a8d0.setContent(html_06bc634c20360030ae03c86d0d616329);
+            
+        
+
+        circle_marker_34987dc6671fb524c534763130324fe3.bindPopup(popup_d641572ec6b6a5848379c83df2b9a8d0)
+        ;
+
+        
+    
+    
+            var circle_marker_9ec5573c3ef144a08740757f2b25efcd = L.circleMarker(
+                [42.351572, -71.04553],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_1c2b0ceaaf1fa2206fc404c2a1f9ebb9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_458f6d1f97beff2b55e00f1530e4edbe = $(`<div id="html_458f6d1f97beff2b55e00f1530e4edbe" style="width: 100.0%; height: 100.0%;">     <b>101 SEAPORT EV-4</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 101 Seaport Blvd, Boston     </div>`)[0];
+                popup_1c2b0ceaaf1fa2206fc404c2a1f9ebb9.setContent(html_458f6d1f97beff2b55e00f1530e4edbe);
+            
+        
+
+        circle_marker_9ec5573c3ef144a08740757f2b25efcd.bindPopup(popup_1c2b0ceaaf1fa2206fc404c2a1f9ebb9)
+        ;
+
+        
+    
+    
+            var circle_marker_2bd92944d9b716b5f27f53806e3b4214 = L.circleMarker(
+                [42.3487236, -71.0646454],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_8728b620ffcd06a4d32e590d716604af = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a534e47ae8d9c1789b80b187a58ac783 = $(`<div id="html_a534e47ae8d9c1789b80b187a58ac783" style="width: 100.0%; height: 100.0%;">     <b>DoubleTree by Hilton - Tesla</b><br>     Power: 8.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 821 Washington St, Boston     </div>`)[0];
+                popup_8728b620ffcd06a4d32e590d716604af.setContent(html_a534e47ae8d9c1789b80b187a58ac783);
+            
+        
+
+        circle_marker_2bd92944d9b716b5f27f53806e3b4214.bindPopup(popup_8728b620ffcd06a4d32e590d716604af)
+        ;
+
+        
+    
+    
+            var circle_marker_ffe3ce0b699a5a1c85e71937c5ed30df = L.circleMarker(
+                [42.362557, -71.064251],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_8729fd3d65e383725193f47d350f5f84 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_98e8ce518badbaae526bd7e5c96214d0 = $(`<div id="html_98e8ce518badbaae526bd7e5c96214d0" style="width: 100.0%; height: 100.0%;">     <b>Longfellow Garage</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 60 Staniford St, Boston     </div>`)[0];
+                popup_8729fd3d65e383725193f47d350f5f84.setContent(html_98e8ce518badbaae526bd7e5c96214d0);
+            
+        
+
+        circle_marker_ffe3ce0b699a5a1c85e71937c5ed30df.bindPopup(popup_8729fd3d65e383725193f47d350f5f84)
+        ;
+
+        
+    
+    
+            var circle_marker_d0a2cba27fd9ea4bc2dd6d1abb7d01a3 = L.circleMarker(
+                [42.349335, -71.04736],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_5cb78e5d89086814e6fbbcceb9d93881 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_751923277195ba84afe002013521f6bf = $(`<div id="html_751923277195ba84afe002013521f6bf" style="width: 100.0%; height: 100.0%;">     <b>400 SUMMER ST P2 EAST 4</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 2 W Service Rd Ext, Boston     </div>`)[0];
+                popup_5cb78e5d89086814e6fbbcceb9d93881.setContent(html_751923277195ba84afe002013521f6bf);
+            
+        
+
+        circle_marker_d0a2cba27fd9ea4bc2dd6d1abb7d01a3.bindPopup(popup_5cb78e5d89086814e6fbbcceb9d93881)
+        ;
+
+        
+    
+    
+            var circle_marker_9f62c1024cbbb2b8e1a68079c404b24a = L.circleMarker(
+                [42.349179, -71.04741],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_4b668f1731ef8d8a55209586bde276c6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1dfccfcc4e59f1dad213ae9d3ba2e8ca = $(`<div id="html_1dfccfcc4e59f1dad213ae9d3ba2e8ca" style="width: 100.0%; height: 100.0%;">     <b>400 SUMMER ST 400 SUMMER/P1-1</b><br>     Power: 50.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 4 W Service Rd, Boston     </div>`)[0];
+                popup_4b668f1731ef8d8a55209586bde276c6.setContent(html_1dfccfcc4e59f1dad213ae9d3ba2e8ca);
+            
+        
+
+        circle_marker_9f62c1024cbbb2b8e1a68079c404b24a.bindPopup(popup_4b668f1731ef8d8a55209586bde276c6)
+        ;
+
+        
+    
+    
+            var circle_marker_0608b5dc1c02241cf275158a75c98461 = L.circleMarker(
+                [42.34927, -71.04729],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_b9ef269ef5111848fca932d62cb5c8af = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1fa586507e5d01a422e59d3d72942009 = $(`<div id="html_1fa586507e5d01a422e59d3d72942009" style="width: 100.0%; height: 100.0%;">     <b>400 SUMMER ST P2-EAST 3</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 2 W Service Rd Ext, Boston     </div>`)[0];
+                popup_b9ef269ef5111848fca932d62cb5c8af.setContent(html_1fa586507e5d01a422e59d3d72942009);
+            
+        
+
+        circle_marker_0608b5dc1c02241cf275158a75c98461.bindPopup(popup_b9ef269ef5111848fca932d62cb5c8af)
+        ;
+
+        
+    
+    
+            var circle_marker_73518cc22a9608530fa9d92f7e912ae3 = L.circleMarker(
+                [42.34925, -71.047264],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_351b72872ebb9905788180547fab5d83 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e8837b65ed74f6723b2e7a7888caf0eb = $(`<div id="html_e8837b65ed74f6723b2e7a7888caf0eb" style="width: 100.0%; height: 100.0%;">     <b>400 SUMMER ST P2-WEST 1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 397 Congress St, Boston     </div>`)[0];
+                popup_351b72872ebb9905788180547fab5d83.setContent(html_e8837b65ed74f6723b2e7a7888caf0eb);
+            
+        
+
+        circle_marker_73518cc22a9608530fa9d92f7e912ae3.bindPopup(popup_351b72872ebb9905788180547fab5d83)
+        ;
+
+        
+    
+    
+            var circle_marker_dd1aea77f9f917fe2d322cdfc18ed379 = L.circleMarker(
+                [42.349197, -71.047295],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_901e353abc4ed0427033840145737951 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f2f05dac5fd23330b7a2d19ab7711a95 = $(`<div id="html_f2f05dac5fd23330b7a2d19ab7711a95" style="width: 100.0%; height: 100.0%;">     <b>400 SUMMER ST P3 EAST2</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 2 W Service Rd, Boston     </div>`)[0];
+                popup_901e353abc4ed0427033840145737951.setContent(html_f2f05dac5fd23330b7a2d19ab7711a95);
+            
+        
+
+        circle_marker_dd1aea77f9f917fe2d322cdfc18ed379.bindPopup(popup_901e353abc4ed0427033840145737951)
+        ;
+
+        
+    
+    
+            var circle_marker_33ce47fbbc0647ab17f470b69ebebe9c = L.circleMarker(
+                [42.34924, -71.04724],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_21c2ecf160283435ee0df2d486c88afa = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c6c613541951f032f2f0fa6b6ce73f47 = $(`<div id="html_c6c613541951f032f2f0fa6b6ce73f47" style="width: 100.0%; height: 100.0%;">     <b>400 SUMMER ST P3-EAST 3</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 397 Congress St, Boston     </div>`)[0];
+                popup_21c2ecf160283435ee0df2d486c88afa.setContent(html_c6c613541951f032f2f0fa6b6ce73f47);
+            
+        
+
+        circle_marker_33ce47fbbc0647ab17f470b69ebebe9c.bindPopup(popup_21c2ecf160283435ee0df2d486c88afa)
+        ;
+
+        
+    
+    
+            var circle_marker_13699aa4aec3255b7730e8e4aaa4baf7 = L.circleMarker(
+                [42.350852, -71.045492],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_cfcfe1c97248fb01c1d2c1f4e84b42c1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_31ba553d604bcd3dca2747649b5d6718 = $(`<div id="html_31ba553d604bcd3dca2747649b5d6718" style="width: 100.0%; height: 100.0%;">     <b>111 AUTUMN LANE 125 AUTUMN 1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 101 Autumn Ln, Boston     </div>`)[0];
+                popup_cfcfe1c97248fb01c1d2c1f4e84b42c1.setContent(html_31ba553d604bcd3dca2747649b5d6718);
+            
+        
+
+        circle_marker_13699aa4aec3255b7730e8e4aaa4baf7.bindPopup(popup_cfcfe1c97248fb01c1d2c1f4e84b42c1)
+        ;
+
+        
+    
+    
+            var circle_marker_ff7c49b11e10af05427eb9b377eca489 = L.circleMarker(
+                [42.349636, -71.046461],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_07cc08e6e0fb7f7ef17671ef23f3fe98 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_463cfaa3767d90cfe0be39c4bfda3c96 = $(`<div id="html_463cfaa3767d90cfe0be39c4bfda3c96" style="width: 100.0%; height: 100.0%;">     <b>SEAPORT L-5 P2 EV CHARGER 1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 404 Congress St, Boston     </div>`)[0];
+                popup_07cc08e6e0fb7f7ef17671ef23f3fe98.setContent(html_463cfaa3767d90cfe0be39c4bfda3c96);
+            
+        
+
+        circle_marker_ff7c49b11e10af05427eb9b377eca489.bindPopup(popup_07cc08e6e0fb7f7ef17671ef23f3fe98)
+        ;
+
+        
+    
+    
+            var circle_marker_dcbfccb1465fd0fb010f7e7acddb35f1 = L.circleMarker(
+                [42.349614, -71.04642],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_b68014cfdab0bfffca212d067a7f204c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ec4c6c0a63398c99cea447775571e8b8 = $(`<div id="html_ec4c6c0a63398c99cea447775571e8b8" style="width: 100.0%; height: 100.0%;">     <b>SEAPORT L-5 P1 EV CHARGER 1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 404 Congress St, Boston     </div>`)[0];
+                popup_b68014cfdab0bfffca212d067a7f204c.setContent(html_ec4c6c0a63398c99cea447775571e8b8);
+            
+        
+
+        circle_marker_dcbfccb1465fd0fb010f7e7acddb35f1.bindPopup(popup_b68014cfdab0bfffca212d067a7f204c)
+        ;
+
+        
+    
+    
+            var circle_marker_22bf2aaab638fc88eb94d30bbd0cc56f = L.circleMarker(
+                [42.363975, -71.050461],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_1d00789fc4f5e78a9c256d6e1e58d696 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_184fdc2f5a73455a06f25e4e82ce127c = $(`<div id="html_184fdc2f5a73455a06f25e4e82ce127c" style="width: 100.0%; height: 100.0%;">     <b>2 ATLANTIC AVE PILOT HOUSE 2</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 2 Atlantic Ave, Boston     </div>`)[0];
+                popup_1d00789fc4f5e78a9c256d6e1e58d696.setContent(html_184fdc2f5a73455a06f25e4e82ce127c);
+            
+        
+
+        circle_marker_22bf2aaab638fc88eb94d30bbd0cc56f.bindPopup(popup_1d00789fc4f5e78a9c256d6e1e58d696)
+        ;
+
+        
+    
+    
+            var circle_marker_19e3fca5127c74a4fba29b9e5419f805 = L.circleMarker(
+                [42.352135, -71.068673],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_93d8f5805bef8332c712e0391fc45a4e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_161114dc20a62524d515a180eef2a2af = $(`<div id="html_161114dc20a62524d515a180eef2a2af" style="width: 100.0%; height: 100.0%;">     <b>Four Seasons Hotel Boston</b><br>     Power: 8.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 200 Boylston St, Boston     </div>`)[0];
+                popup_93d8f5805bef8332c712e0391fc45a4e.setContent(html_161114dc20a62524d515a180eef2a2af);
+            
+        
+
+        circle_marker_19e3fca5127c74a4fba29b9e5419f805.bindPopup(popup_93d8f5805bef8332c712e0391fc45a4e)
+        ;
+
+        
+    
+    
+            var circle_marker_b1c30e43fe36cee3f4d453b49f2cb64d = L.circleMarker(
+                [42.36401, -71.05042],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_82b7bbb3ff2c90f783ae681a425e9f31 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_42d1ed2c75005156131efe28fcecdd19 = $(`<div id="html_42d1ed2c75005156131efe28fcecdd19" style="width: 100.0%; height: 100.0%;">     <b>2 ATLANTIC AVE PILOT HOUSE 1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 2 Atlantic Ave, Boston     </div>`)[0];
+                popup_82b7bbb3ff2c90f783ae681a425e9f31.setContent(html_42d1ed2c75005156131efe28fcecdd19);
+            
+        
+
+        circle_marker_b1c30e43fe36cee3f4d453b49f2cb64d.bindPopup(popup_82b7bbb3ff2c90f783ae681a425e9f31)
+        ;
+
+        
+    
+    
+            var circle_marker_3594a1909ae859daabe902cbbc0df413 = L.circleMarker(
+                [42.349054, -71.046733],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_f153d48ab202994d101ce33687052bcd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c36c71f557f04d81c4b98a0b33c27a7f = $(`<div id="html_c36c71f557f04d81c4b98a0b33c27a7f" style="width: 100.0%; height: 100.0%;">     <b>400 SUMMER ST P3-2</b><br>     Power: 50.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 391 Congress St, Boston     </div>`)[0];
+                popup_f153d48ab202994d101ce33687052bcd.setContent(html_c36c71f557f04d81c4b98a0b33c27a7f);
+            
+        
+
+        circle_marker_3594a1909ae859daabe902cbbc0df413.bindPopup(popup_f153d48ab202994d101ce33687052bcd)
+        ;
+
+        
+    
+    
+            var circle_marker_292f9eb03113410ba75a235849cd79b9 = L.circleMarker(
+                [42.36497, -71.059349],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "gray", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_61f83896304aa65781717f5e3539a13a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f0e9152e140e79a6ef8c8715a13b898d = $(`<div id="html_f0e9152e140e79a6ef8c8715a13b898d" style="width: 100.0%; height: 100.0%;">     <b>RELATED BEAL RELATED BEAL 1</b><br>     Power: 3.7 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 105 Beverly Street, Boston     </div>`)[0];
+                popup_61f83896304aa65781717f5e3539a13a.setContent(html_f0e9152e140e79a6ef8c8715a13b898d);
+            
+        
+
+        circle_marker_292f9eb03113410ba75a235849cd79b9.bindPopup(popup_61f83896304aa65781717f5e3539a13a)
+        ;
+
+        
+    
+    
+            var circle_marker_cec0fc17fcb7e7c00422879c3280af5a = L.circleMarker(
+                [42.348976, -71.046656],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_37c27a187869b3f7a15374178034f70e);
+        
+    
+        var popup_e999f9897aace22ff260d09c7cdc897f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_689ebb27640fcdde148dc19a88d343a4 = $(`<div id="html_689ebb27640fcdde148dc19a88d343a4" style="width: 100.0%; height: 100.0%;">     <b>400 SUMMER ST 400 SUMMER/P2-2</b><br>     Power: 50.0 kW<br>     Type: <br>     Operator: Unknown<br>     Address: 410 Summer St, Boston     </div>`)[0];
+                popup_e999f9897aace22ff260d09c7cdc897f.setContent(html_689ebb27640fcdde148dc19a88d343a4);
+            
+        
+
+        circle_marker_cec0fc17fcb7e7c00422879c3280af5a.bindPopup(popup_e999f9897aace22ff260d09c7cdc897f)
+        ;
+
+        
+    
+</script>
+</html>

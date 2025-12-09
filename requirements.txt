@@ -1,0 +1,26 @@
+# Core Data Science
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+
+# Geospatial
+osmnx
+geopandas
+shapely
+
+# Optimization
+ortools
+
+# Visualization
+plotly
+folium
+
+# Utilities
+requests
+jupyter
+notebook
+
+# Optional - Elevation data
+srtm.py
